@@ -15,11 +15,6 @@ Essentials
 - Address management, transactions (with product logs)
 - Pagination, filtering, ownership & admin checks
 
-Docs & testing
-
-- Full API reference: [API_DOCUMENTATION.md](API_DOCUMENTATION.md)
-- Quick testing guide: [QUICKSTART.md](QUICKSTART.md)
-
 Notes
 
 - Set a strong `JWT_SECRET` in `.env` for production
@@ -34,7 +29,7 @@ Run from scratch
 2. Clone & prepare
 
 ```bash
-git clone <repository-url>
+git clone https://github.com/ZulhanF/evermos-backend.git
 cd evermos-backend
 # Windows: copy .env.example .env
 cp .env.example .env
