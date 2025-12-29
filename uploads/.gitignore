@@ -1,0 +1,4 @@
+# Uploads directory for user-uploaded files
+*
+!.gitignore
+.env
